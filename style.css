@@ -1,0 +1,130 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f2f4f8;
+  color: #1d2330;
+  padding: 16px;
+}
+
+.card {
+  background: #fff;
+  width: 100%;
+  max-width: 460px;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  font-size: 1.4rem;
+  margin: 0 0 20px;
+}
+
+.output {
+  display: flex;
+  gap: 8px;
+}
+
+#password {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 1rem;
+  border: 1px solid #cfd6e4;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 14px;
+  border: 1px solid #cfd6e4;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font: inherit;
+}
+
+button:hover { background: #f5f7fb; }
+
+button.primary {
+  width: 100%;
+  margin-top: 16px;
+  background: #3b6cf6;
+  border-color: #3b6cf6;
+  color: #fff;
+  font-weight: 600;
+}
+
+button.primary:hover { background: #2f5bd9; }
+
+.strength {
+  margin: 14px 0 20px;
+}
+
+.bar {
+  height: 8px;
+  background: #e5e9f2;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+#bar-fill {
+  height: 100%;
+  width: 0;
+  transition: width 0.2s, background 0.2s;
+}
+
+#strength-label {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.9rem;
+}
+
+.field {
+  display: block;
+  margin-bottom: 18px;
+}
+
+.field input[type=range] {
+  width: 100%;
+  margin-top: 6px;
+}
+
+fieldset {
+  border: 1px solid #e0e5ef;
+  border-radius: 8px;
+  padding: 12px 14px;
+  display: grid;
+  gap: 8px;
+}
+
+legend { padding: 0 6px; }
+
+fieldset label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.message {
+  min-height: 1.2em;
+  margin: 12px 0 0;
+  font-size: 0.9rem;
+  color: #2e7d32;
+  text-align: center;
+}
+
+@media (prefers-color-scheme: dark) {
+  body { background: #14171f; color: #e6e9f0; }
+  .card { background: #1e222c; box-shadow: none; }
+  #password, button, fieldset { background: #262b36; border-color: #3a4150; color: #e6e9f0; }
+  button:hover { background: #2d3340; }
+  .bar { background: #333a48; }
+}
